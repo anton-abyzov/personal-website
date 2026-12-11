@@ -34,7 +34,7 @@ document.querySelectorAll('.nav-link').forEach(link => {
 
 // Typewriter effect
 const phrases = [
-    'Founder of SpecWithCode',
+    'Founder of Persi',
     'Platform Technology Lead',
     'AI Agent Skills Pioneer',
     'Open Source Maintainer',
